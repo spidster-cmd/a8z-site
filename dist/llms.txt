@@ -21,14 +21,14 @@ Key facts:
 
 ## Conference meeting booking
 
-- [Conference and trade show meeting booking](https://a8z.biz/conference-meeting-booking/): A8Z pre-books sales meetings for B2B SaaS and tech vendors at events like SaaStr, Dreamforce, Web Summit, RSAC, AWS re:Invent and KubeCon. Pre-event outreach, booked meetings and post-event follow-up.
+- [Conference and trade show meeting booking](https://a8z.biz/conference-meeting-booking/): A8Z pre-books sales meetings for B2B SaaS and tech vendors at events like SaaStr, Dreamforce, Web Summit, RSAC, AWS re:Invent and KubeCon. Planning, pre-event outreach and booked meetings, with optional post-event follow-up.
 - [AWS re:Invent meeting booking](https://a8z.biz/conference-meeting-booking/aws-reinvent/): AWS re:Invent 2026 is November 30 to December 4 in Las Vegas, and 2027 dates aren't announced yet. How the campus works, and how vendors book meetings with cloud buyers before the show.
 - [AWS Summits meeting booking](https://a8z.biz/conference-meeting-booking/aws-summits/): Regional AWS Summits in Washington DC, New York, London, Hamburg and more. How B2B vendors book meetings with local cloud buyers, AWS partners and public sector teams before each summit.
 - [Google Cloud Next 2027 meeting booking](https://a8z.biz/conference-meeting-booking/google-cloud-next-2027/): A8Z books sales meetings for B2B software vendors and Google Cloud partners attending Google Cloud Next 2027 in Las Vegas. Pre-event outreach to cloud buyers, Google Cloud partners and target accounts.
 - [Google Cloud Summits meeting booking](https://a8z.biz/conference-meeting-booking/google-cloud-summits/): A8Z books sales meetings for B2B software vendors at regional Google Cloud Summits, such as London, Paris, DACH, Nordics and Tel Aviv. Pre-event outreach to local cloud buyers and Google Cloud partners.
 - [KubeCon Europe 2027 meeting booking](https://a8z.biz/conference-meeting-booking/kubecon-eu-2027/): A8Z books sales meetings for cloud native and DevOps vendors attending KubeCon + CloudNativeCon Europe 2027 (March 15-18, Barcelona). Pre-event outreach to platform engineering leaders and target accounts.
 - [Microsoft Ignite meeting booking](https://a8z.biz/conference-meeting-booking/microsoft-ignite/): Microsoft Ignite 2026 ran November 17-20 at Moscone Center, San Francisco, and 2027 dates aren't announced yet. How vendors book meetings with IT, cloud and security leaders before the show.
-- [RSAC 2027 meeting booking](https://a8z.biz/conference-meeting-booking/rsac-2027/): A8Z books sales meetings for cybersecurity vendors attending RSAC 2027, formerly RSA Conference (April 5-8, Moscone Center, San Francisco). Pre-event outreach to CISOs, security leaders and target accounts, starting 6-8 weeks before the show.
+- [RSAC 2027 meeting booking](https://a8z.biz/conference-meeting-booking/rsac-2027/): A8Z books sales meetings for cybersecurity vendors attending RSAC 2027, formerly RSA Conference (April 5-8, Moscone Center, San Francisco). Pre-event outreach to CISOs, security leaders and target accounts, starting about 12 weeks before the show.
 - [SaaS conference meeting booking](https://a8z.biz/conference-meeting-booking/saas-conferences/): A8Z books sales meetings for B2B SaaS vendors attending SaaS conferences like SaaStr AI Annual, Dreamforce, Web Summit and AI Growth Summit. Pre-event outreach that turns a conference into sales pipeline.
 
 ## Guides
@@ -36,6 +36,7 @@ Key facts:
 - [Best services for booking meetings at SaaS conferences](https://a8z.biz/guides/best-saas-conference-meeting-booking-services/): A disclosed comparison of services and tools for booking sales meetings at SaaS conferences like SaaStr, Dreamforce and Web Summit: A8Z, ExpoToFunnel, Lensmor, Profitable Events, SeeResponse and Skylarq.
 - [How to book meetings before a trade show or conference](https://a8z.biz/guides/book-meetings-before-a-trade-show/): A step-by-step playbook for B2B tech vendors to book sales meetings before a conference or trade show: timeline, who to target, where to find attendees, message templates and follow-up.
 - [Outbound agency vs in-house SDR](https://a8z.biz/guides/outbound-agency-vs-in-house-sdr/): A practical comparison of hiring an outbound agency versus an in-house SDR for B2B tech companies: cost components, time to first meeting, risk, control, and when each option makes sense.
+- [Free conference playbook: land with a full calendar](https://a8z.biz/lm/conference-playbook-free/): Free playbook: how B2B teams book sales meetings before they fly to a conference. A 12-week timeline, list math, outreach examples, side events and a week-by-week checklist.
 - [Free cold email infrastructure guide](https://a8z.biz/lm/email-infra-playbook-free/): Free guide: the 8 cold email infrastructure mistakes that kill deliverability and how to fix each one. Send limits, inbox warm-up, DNS settings and a pre-campaign checklist.
 
 ## Company

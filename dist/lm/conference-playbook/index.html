@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>The Conference Playbook | A8Z</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/assets/a8z-logo.png">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', -apple-system, sans-serif; background: #F0F6FF; color: #1a1f36; }
+    .logo { text-align: center; padding: 40px 0 8px; }
+    .logo img { height: 48px; width: auto; }
+    .main { display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: center; max-width: 1000px; margin: 0 auto; padding: 24px 40px 40px; }
+    .cover { width: 100%; border-radius: 10px; box-shadow: 0 20px 60px rgba(59,130,246,0.15), 0 4px 16px rgba(0,0,0,0.1); }
+    .badge { display: inline-block; background: #EFF6FF; color: #2563EB; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; border: 1px solid #BFDBFE; margin-bottom: 16px; }
+    h1 { font-size: clamp(26px, 3vw, 38px); font-weight: 900; color: #0f1729; line-height: 1.15; letter-spacing: -1px; margin-bottom: 12px; }
+    h1 em { font-style: normal; color: #3B82F6; }
+    .sub { font-size: 15px; color: #5a6478; line-height: 1.6; margin-bottom: 22px; }
+    .btn { display: inline-block; padding: 14px 26px; background: #3B82F6; color: #fff; font-size: 15px; font-weight: 700; border-radius: 9px; text-decoration: none; }
+    .btn:hover { background: #2563EB; }
+    .note { font-size: 13px; color: #6b7280; margin-top: 12px; }
+    .next { max-width: 1000px; margin: 0 auto; padding: 8px 40px 60px; }
+    .next h2 { font-size: 20px; font-weight: 800; color: #0f1729; margin-bottom: 16px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: #fff; border: 1px solid #dce6f7; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; }
+    .card h3 { font-size: 15px; font-weight: 700; color: #0f1729; margin-bottom: 8px; }
+    .card p { font-size: 13.5px; color: #5a6478; line-height: 1.55; margin-bottom: 14px; flex: 1; }
+    .card a { font-size: 14px; font-weight: 700; color: #2563EB; text-decoration: none; }
+    .card a:hover { text-decoration: underline; }
+    .foot { text-align: center; font-size: 12px; color: #9ca3af; padding-bottom: 40px; }
+    @media (max-width: 760px) {
+      .main { grid-template-columns: 1fr; gap: 28px; padding: 20px; }
+      .cover { max-width: 220px; margin: 0 auto; display: block; }
+      .next { padding: 8px 20px 40px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F8LC078TPW"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-F8LC078TPW');
+// Count clicks on the links that turn a visitor into a lead.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.href, name = null;
+  if (h.indexOf('cal.com/') > -1) name = 'book_call_click';
+  else if (h.indexOf('whatsapp.com/') > -1) name = 'whatsapp_click';
+  else if (h.indexOf('mailto:') === 0) name = 'email_click';
+  else if (h.indexOf('/lm/email-infra-playbook-free') > -1) name = 'playbook_click';
+  else if (h.indexOf('/lm/conference-playbook-free') > -1) name = 'conference_playbook_click';
+  else if (h.indexOf('a8z-conference-playbook.pdf') > -1) name = 'conference_playbook_download';
+  if (name) gtag('event', name, {link_url: h, page_path: location.pathname});
+}, true);
+</script>
+</head>
+<body>
+  <div class="logo"><a href="https://a8z.biz"><img src="/assets/a8z-logo-dark.png" alt="A8Z"></a></div>
+
+  <div class="main">
+    <img class="cover" src="/assets/conference-playbook-cover.jpg" alt="The Conference Playbook: Land with a full calendar">
+    <div>
+      <span class="badge">Your playbook is ready</span>
+      <h1>Here's how to land with a <em>full calendar</em>.</h1>
+      <p class="sub">Download the PDF below. If your show is in the spring, start with chapter 02: the 12-week timeline. It tells you if you're already late.</p>
+      <a class="btn" href="/assets/a8z-conference-playbook.pdf" download>Download the playbook (PDF)</a>
+      <p class="note">23 pages, with a week-by-week checklist at the end.</p>
+    </div>
+  </div>
+
+  <div class="next">
+    <h2>What's next</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Sending email for the show?</h3>
+        <p>Set up your domains and inboxes 12 weeks out, so your invites land in the inbox. My free email infrastructure playbook covers the whole setup.</p>
+        <a href="/lm/email-infra-playbook-free/">Get the email playbook</a>
+      </div>
+      <div class="card">
+        <h3>Stuck on the math?</h3>
+        <p>Send me the show, your list size and how many people can send. I'll tell you when you need to start.</p>
+        <a href="https://www.linkedin.com/in/or-alperovitz/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      </div>
+      <div class="card">
+        <h3>Want it done for you?</h3>
+        <p>A8Z books your meetings before you land, and I can join your team at the booth. 30 minutes to see if it fits your next show.</p>
+        <a href="https://cal.com/or-alperovitz/30min" target="_blank" rel="noopener">Book a call</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="foot">A8Z &middot; Conference meeting booking &middot; or@a8z.biz</p>
+<script src="https://widget.tabnav.com/limited-widget.min.js.gz?req=zPo_UbLble95brgMwNv0peupJo4" tnv-data-config='{"language":"en","color":"#405ec3","buttonColor":"#405ec3","buttonSize":"small","widgetSize":"small","widgetLocation":"right","buttonLocation":"bottom"}' defer></script>
+<noscript> פתרונות נגישות לאתרי אינטרנט לפי התקן הישראלי 5568<a href="https://tabnav.com/he">הנגשת אתרים</a> </noscript>
+</body>
+</html>
