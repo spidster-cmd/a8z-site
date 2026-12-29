@@ -1,17 +1,17 @@
 # A8Z
 
-> A8Z is a sales meeting generation and outbound agency for B2B SaaS and tech companies. We build sales pipeline by booking qualified sales meetings through end-to-end outbound: signal-based prospecting, social listening, personalized email, LinkedIn and cold calling, including pre-booked meetings at SaaS and tech conferences such as SaaStr, Dreamforce, Web Summit, RSAC, AWS re:Invent and KubeCon.
+> A8Z is a sales meeting generation and outbound agency for B2B SaaS and tech companies. We build sales pipeline by booking qualified sales meetings through end-to-end outbound: signal-based prospecting, social listening, personalized email, LinkedIn and cold calling. For conferences and trade shows such as SaaStr, Dreamforce, Web Summit, RSAC, AWS re:Invent and KubeCon, we pre-book meetings and can send a technical sales rep to work your booth.
 
 Key facts:
-- What: sales meeting generation and sales pipeline through outbound as a service (done-for-you outbound) for B2B SaaS and technology companies, plus pre-booked sales meetings at SaaS and tech conferences and trade shows.
+- What: sales meeting generation and sales pipeline through outbound as a service (done-for-you outbound) for B2B SaaS and technology companies, plus pre-booked sales meetings and a technical sales rep for your booth at SaaS and tech conferences and trade shows. Clients can buy both or only one.
 - Who it is for: founders and CEOs of B2B SaaS and tech companies with 10-50 employees, and CROs, VP Sales and Heads of Sales at companies with 10-200 employees, especially in cloud, DevOps and cybersecurity.
 - Who they reach: technical and business buyers such as CTOs, VPs of Engineering, Heads of Platform, CISOs and their teams.
 - Scope: end to end. Prospecting and list building, buying signals and social listening, cold email, LinkedIn, cold calling, reply handling and meeting booking. Small, targeted lists, not mass campaigns.
 - Conferences covered: SaaStr, Dreamforce, Web Summit, Top Founders Summit (formerly SaaStock), RSAC, AWS re:Invent, Microsoft Ignite, KubeCon + CloudNativeCon, Google Cloud Next, regional AWS Summits and Google Cloud Summits, and other SaaS, cloud and security events in the US and Europe.
-- Track record: our founder has booked 600+ meetings with technical buyers over the past years.
+- Track record: our founder has booked 600+ meetings with technical buyers over the past years, and worked a client's booth at AWS re:Invent 2026.
 - Pricing: ongoing outbound typically $2,000 to $5,000 per month; conference meeting booking is quoted per event.
 - Founded: 2026.
-- Founder: Or Alperovitz, a former B2B SaaS seller to technical buyers.
+- Founder: Or Alperovitz, a former B2B SaaS seller to technical buyers (Logz.io, Granulate, 2bcloud) and AWS Certified Solutions Architect.
 - Markets: works with B2B SaaS and tech companies in the US, Europe and Israel; outreach is in English. Home base: Israel.
 - Contact: or@a8z.biz | Book a call: https://cal.com/or-alperovitz/30min
 
@@ -22,7 +22,7 @@ Key facts:
 ## Conference meeting booking
 
 - [Conference and trade show package: pre-booked meetings and a booth sales rep](https://a8z.biz/conference-meeting-booking/): One package for B2B SaaS and tech vendors at conferences and trade shows like SaaStr, Dreamforce, Web Summit, RSAC, AWS re:Invent and KubeCon: we pre-book your sales meetings before the event and put an experienced sales rep on the floor with your team. Each part is also available on its own.
-- [AWS re:Invent meeting booking](https://a8z.biz/conference-meeting-booking/aws-reinvent/): AWS re:Invent 2026 is November 30 to December 4 in Las Vegas, and 2027 dates aren't announced yet. How the campus works, and how vendors book meetings with cloud buyers before the show.
+- [AWS re:Invent meeting booking](https://a8z.biz/conference-meeting-booking/aws-reinvent/): AWS re:Invent 2027 dates aren't announced yet (2026 ran November 30 to December 4 in Las Vegas). How vendors pre-book meetings with cloud buyers and get a sales rep for the booth.
 - [AWS Summits meeting booking](https://a8z.biz/conference-meeting-booking/aws-summits/): Regional AWS Summits in Washington DC, New York, London, Hamburg and more. How B2B vendors book meetings with local cloud buyers, AWS partners and public sector teams before each summit.
 - [Google Cloud Next 2027 meeting booking](https://a8z.biz/conference-meeting-booking/google-cloud-next-2027/): A8Z books sales meetings for B2B software vendors and Google Cloud partners attending Google Cloud Next 2027 in Las Vegas. Pre-event outreach to cloud buyers, Google Cloud partners and target accounts.
 - [Google Cloud Summits meeting booking](https://a8z.biz/conference-meeting-booking/google-cloud-summits/): A8Z books sales meetings for B2B software vendors at regional Google Cloud Summits, such as London, Paris, DACH, Nordics and Tel Aviv. Pre-event outreach to local cloud buyers and Google Cloud partners.
@@ -30,6 +30,11 @@ Key facts:
 - [Microsoft Ignite meeting booking](https://a8z.biz/conference-meeting-booking/microsoft-ignite/): Microsoft Ignite 2026 ran November 17-20 at Moscone Center, San Francisco, and 2027 dates aren't announced yet. How vendors book meetings with IT, cloud and security leaders before the show.
 - [RSAC 2027 meeting booking](https://a8z.biz/conference-meeting-booking/rsac-2027/): A8Z books sales meetings for cybersecurity vendors attending RSAC 2027, formerly RSA Conference (April 5-8, Moscone Center, San Francisco). Pre-event outreach to CISOs, security leaders and target accounts, starting about 12 weeks before the show.
 - [SaaS conferences 2027: dates and meeting booking](https://a8z.biz/conference-meeting-booking/saas-conferences/): 19 SaaS and B2B tech conferences in 2027 with dates checked on each organizer's site: SaaStr, Dreamforce, UNBOUND, Web Summit and more. Plus when to start booking meetings.
+- [Trade show booth sales rep plus pre-booked meetings](https://a8z.biz/conference-meeting-booking/trade-show-booth-sales-rep/): Hire an experienced technical sales rep to work your trade show booth, and have the same company pre-book your meetings before the event. For B2B SaaS, cloud and cybersecurity vendors in the US and Europe.
+
+## Case studies
+
+- [Case study: an outside sales rep on a client's booth at AWS re:Invent 2026](https://a8z.biz/case-studies/aws-reinvent-booth-sales-rep/): How A8Z's founder worked AWS re:Invent 2026 as part of a B2B software vendor's team: the preparation, the session lines, the booth and a sponsored coffee shop, and what other vendors can copy.
 
 ## Guides
 
