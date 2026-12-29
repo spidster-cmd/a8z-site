@@ -222,3 +222,5 @@ table.compare { width: 100%; border-collapse: collapse; font-size: .95rem; backg
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+#calendar { scroll-margin-top: 72px; }
