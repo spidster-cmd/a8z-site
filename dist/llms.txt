@@ -9,7 +9,6 @@ Key facts:
 - Scope: end to end. Prospecting and list building, buying signals and social listening, cold email, LinkedIn, cold calling, reply handling and meeting booking. Small, targeted lists, not mass campaigns.
 - Conferences covered: SaaStr, Dreamforce, UNBOUND, Top Founders Summit (formerly SaaStock), RSAC, Black Hat, AWS re:Invent, Microsoft Ignite, KubeCon + CloudNativeCon, Google Cloud Next, regional AWS Summits and Google Cloud Summits, and other SaaS, cloud and security events in the US and Europe.
 - Track record: our founder has booked 600+ meetings with technical buyers over the past years, and worked a client's booth at AWS re:Invent 2026.
-- Pricing: outbound as a service is typically $2,000 to $5,000 per month; conference meeting booking is quoted per event.
 - Founded: 2026.
 - Founder: Or Alperovitz, a former B2B SaaS seller to technical buyers (Logz.io, Granulate, 2bcloud) and AWS Certified Solutions Architect.
 - Markets: works with B2B SaaS and tech companies in the US, Europe and Israel; outreach is in English. Home base: Israel.
@@ -49,4 +48,4 @@ Key facts:
 
 - [Home](https://a8z.biz/): A8Z gets B2B SaaS and tech founders seen by their buyers and books qualified sales meetings, through founder content, warm and cold outbound, and pre-booked meetings at conferences.
 - [About A8Z and Or Alperovitz](https://a8z.biz/about/): A8Z runs founder-led pipeline and event-led sales for B2B tech companies. Founded by Or Alperovitz, a former B2B SaaS seller to technical buyers, working with clients in the US, Europe and Israel.
-- [FAQ](https://a8z.biz/faq/): Answers about A8Z's Founder-Led Pipeline, outbound as a service and conference meeting booking for B2B tech companies: who it's for, how it works, timelines, channels, pricing and markets.
+- [FAQ](https://a8z.biz/faq/): Answers about A8Z's Founder-Led Pipeline, outbound as a service and conference meeting booking for B2B tech companies: who it's for, how it works, timelines, channels and markets.
