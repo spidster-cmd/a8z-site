@@ -1,14 +1,15 @@
 # A8Z
 
-> A8Z gets B2B SaaS and tech founders known by their buyers and turns that into qualified sales meetings. We work in two ways. Founder-Led Pipeline combines founder content on LinkedIn, warm outbound to people who engage, and cold outbound by email, LinkedIn and phone. Event-led Sales pre-books meetings before SaaS, cloud and cybersecurity conferences and puts a sales rep at your booth.
+> A8Z helps B2B SaaS and tech founders get seen by their buyers and turns that attention into qualified sales meetings. We work in two ways. Founder-Led Pipeline combines founder content on LinkedIn, warm outbound to people who engage, and cold outbound by email, LinkedIn and phone. Event-led Sales pre-books meetings before SaaS, cloud and cybersecurity conferences and puts a sales rep at your booth.
 
 Key facts:
 - What: Founder-Led Pipeline (founder LinkedIn content, warm outbound and cold outbound in one monthly service), outbound as a service for sales teams, and Event-led Sales: pre-booked sales meetings and a technical sales rep for your booth at SaaS and tech conferences and trade shows. Clients can buy both or only one.
 - Who it is for: founders and CEOs of B2B SaaS and tech companies with 10-50 employees, and CROs, VP Sales and Heads of Sales at companies with 10-200 employees, especially in cloud, DevOps and cybersecurity.
 - Who they reach: technical and business buyers such as CTOs, VPs of Engineering, Heads of Platform, CISOs and their teams.
 - Scope: end to end. Prospecting and list building, buying signals and social listening, cold email, LinkedIn, cold calling, reply handling and meeting booking. Small, targeted lists, not mass campaigns.
-- Conferences covered: SaaStr, Dreamforce, UNBOUND, Top Founders Summit (formerly SaaStock), RSAC, Black Hat, Databricks Data + AI Summit, AWS re:Invent, Microsoft Ignite, KubeCon + CloudNativeCon, Google Cloud Next, regional AWS Summits and Google Cloud Summits, and other SaaS, cloud and security events in the US and Europe.
-- Track record: our founder has booked 600+ meetings with technical buyers over the past years, and worked a client's booth at AWS re:Invent 2026. 80% of A8Z's own clients came from LinkedIn, and one post in May 2026 led to 23 meetings and 4 clients.
+- Conferences covered: SaaStr, Dreamforce, Web Summit, Top Founders Summit (formerly SaaStock), RSAC, AWS re:Invent, Microsoft Ignite, KubeCon + CloudNativeCon, Google Cloud Next, regional AWS Summits and Google Cloud Summits, and other SaaS, cloud and security events in the US and Europe.
+- Track record: our founder has booked 600+ meetings with technical buyers over the past years, and worked a client's booth at AWS re:Invent 2026.
+- Pricing: Founder-Led Pipeline is a fixed monthly fee, quoted after a call; outbound as a service is typically $2,000 to $5,000 per month; conference meeting booking is quoted per event.
 - Founded: 2026.
 - Founder: Or Alperovitz, a former B2B SaaS seller to technical buyers (Logz.io, Granulate, 2bcloud) and AWS Certified Solutions Architect.
 - Markets: works with B2B SaaS and tech companies in the US, Europe and Israel; outreach is in English. Home base: Israel.
@@ -16,44 +17,36 @@ Key facts:
 
 ## Services
 
-- [Founder-Led Pipeline](https://a8z.biz/founder-led-pipeline/): Done-for-you LinkedIn posts and outbound for B2B SaaS and tech founders: posts in your voice, warm conversations with buyers who engage, cold outreach by email, LinkedIn and phone, and booked meetings.
+- [Founder-Led Pipeline](https://a8z.biz/founder-led-pipeline/): Done-for-you founder visibility and outbound for B2B SaaS and tech: posts in your voice, warm conversations with buyers who engage, cold outreach by email, LinkedIn and phone, and booked meetings.
 - [Outbound as a Service](https://a8z.biz/outbound-as-a-service/): End-to-end outbound that generates qualified sales meetings and sales pipeline for B2B SaaS and tech companies: signal-based prospecting, social listening, email, LinkedIn, cold calling and reply handling.
 
 ## Conference meeting booking
 
-- [Conference and trade show package: pre-booked meetings and a booth sales rep](https://a8z.biz/conference-meeting-booking/): One package for B2B SaaS and tech vendors at conferences and trade shows like SaaStr, Dreamforce, UNBOUND, RSAC, AWS re:Invent and KubeCon: we pre-book your sales meetings before the event and put an experienced sales rep on the floor with your team. Each part is also available on its own.
+- [Conference and trade show package: pre-booked meetings and a booth sales rep](https://a8z.biz/conference-meeting-booking/): One package for B2B SaaS and tech vendors at conferences and trade shows like SaaStr, Dreamforce, Web Summit, RSAC, AWS re:Invent and KubeCon: we pre-book your sales meetings before the event and put an experienced sales rep on the floor with your team. Each part is also available on its own.
 - [AWS re:Invent meeting booking](https://a8z.biz/conference-meeting-booking/aws-reinvent/): AWS re:Invent 2027 dates aren't announced yet (2026 ran November 30 to December 4 in Las Vegas). How vendors pre-book meetings with cloud buyers and get a sales rep for the booth.
 - [AWS Summits meeting booking](https://a8z.biz/conference-meeting-booking/aws-summits/): Regional AWS Summits in Washington DC, New York, London, Hamburg and more. How B2B vendors book meetings with local cloud buyers, AWS partners and public sector teams before each summit.
-- [Black Hat USA 2027 meeting booking](https://a8z.biz/conference-meeting-booking/black-hat-usa-2027/): A8Z books sales meetings for cybersecurity vendors at Black Hat USA 2027 (July 31 - August 5, Mandalay Bay, Las Vegas). When to start, who to reach, and how to use the two Briefings days.
-- [Databricks Data + AI Summit 2027 meeting booking](https://a8z.biz/conference-meeting-booking/data-ai-summit-2027/): A8Z books sales meetings for data and AI vendors at Databricks Data + AI Summit 2027 (June 21-24, San Francisco). Who to reach, when to start, and how to meet data leaders among a big technical crowd.
 - [Google Cloud Next 2027 meeting booking](https://a8z.biz/conference-meeting-booking/google-cloud-next-2027/): A8Z books sales meetings for B2B software vendors and Google Cloud partners attending Google Cloud Next 2027 in Las Vegas. Pre-event outreach to cloud buyers, Google Cloud partners and target accounts.
 - [Google Cloud Summits meeting booking](https://a8z.biz/conference-meeting-booking/google-cloud-summits/): A8Z books sales meetings for B2B software vendors at regional Google Cloud Summits, such as London, Paris, DACH, Nordics and Tel Aviv. Pre-event outreach to local cloud buyers and Google Cloud partners.
-- [KubeCon Europe 2027 meeting booking](https://a8z.biz/conference-meeting-booking/kubecon-eu-2027/): A8Z books sales meetings for cloud native and DevOps vendors attending KubeCon + CloudNativeCon Europe 2027 (March 15-18, Barcelona). Pre-event outreach to platform engineering leaders, plus a technical sales rep for your booth.
+- [KubeCon Europe 2027 meeting booking](https://a8z.biz/conference-meeting-booking/kubecon-eu-2027/): A8Z books sales meetings for cloud native and DevOps vendors attending KubeCon + CloudNativeCon Europe 2027 (March 15-18, Barcelona). Pre-event outreach to platform engineering leaders and target accounts.
 - [Microsoft Ignite meeting booking](https://a8z.biz/conference-meeting-booking/microsoft-ignite/): Microsoft Ignite 2026 ran November 17-20 at Moscone Center, San Francisco, and 2027 dates aren't announced yet. How vendors book meetings with IT, cloud and security leaders before the show.
 - [RSAC 2027 meeting booking](https://a8z.biz/conference-meeting-booking/rsac-2027/): A8Z books sales meetings for cybersecurity vendors attending RSAC 2027, formerly RSA Conference (April 5-8, Moscone Center, San Francisco). Pre-event outreach to CISOs, security leaders and target accounts, starting about 12 weeks before the show.
-- [SaaS conferences 2027: dates and meeting booking](https://a8z.biz/conference-meeting-booking/saas-conferences/): 19 SaaS and B2B tech conferences in 2027 with dates checked on each organizer's site: SaaStr, Dreamforce, UNBOUND, Infosecurity Europe and more. Plus when to start booking meetings.
-- [SaaStr AI Annual 2027 meeting booking](https://a8z.biz/conference-meeting-booking/saastr-annual-2027/): A8Z books sales meetings for B2B vendors going to SaaStr AI Annual 2027 (May 11-12, San Mateo). Who goes, how to use the matchmaking app, when to start, and how to fill two show days.
+- [SaaS conferences 2027: dates and meeting booking](https://a8z.biz/conference-meeting-booking/saas-conferences/): 19 SaaS and B2B tech conferences in 2027 with dates checked on each organizer's site: SaaStr, Dreamforce, UNBOUND, Web Summit and more. Plus when to start booking meetings.
 - [Trade show booth sales rep plus pre-booked meetings](https://a8z.biz/conference-meeting-booking/trade-show-booth-sales-rep/): Hire an experienced technical sales rep to work your trade show booth, and have the same company pre-book your meetings before the event. For B2B SaaS, cloud and cybersecurity vendors in the US and Europe.
 
 ## Case studies
 
 - [Case study: an outside sales rep on a client's booth at AWS re:Invent 2026](https://a8z.biz/case-studies/aws-reinvent-booth-sales-rep/): How A8Z's founder worked AWS re:Invent 2026 as part of a B2B software vendor's team: the preparation, the session lines, the booth and a sponsored coffee shop, and what other vendors can copy.
-- [Case study: one LinkedIn post, 23 sales meetings, 4 clients](https://a8z.biz/case-studies/linkedin-post-23-meetings/): How A8Z's founder turned one LinkedIn post into 23 sales meetings and 4 clients in two months: the three months of work before it, what the post said, and what he did with everyone who reacted.
 
 ## Guides
 
-- [Best services for booking meetings at SaaS conferences](https://a8z.biz/guides/best-saas-conference-meeting-booking-services/): A disclosed comparison of services and tools for booking sales meetings at SaaS conferences like SaaStr, Dreamforce and UNBOUND: A8Z, ExpoToFunnel, Lensmor, Profitable Events, SeeResponse and Skylarq.
+- [Best services for booking meetings at SaaS conferences](https://a8z.biz/guides/best-saas-conference-meeting-booking-services/): A disclosed comparison of services and tools for booking sales meetings at SaaS conferences like SaaStr, Dreamforce and Web Summit: A8Z, ExpoToFunnel, Lensmor, Profitable Events, SeeResponse and Skylarq.
 - [How to book meetings before a trade show or conference](https://a8z.biz/guides/book-meetings-before-a-trade-show/): A step-by-step playbook for B2B tech vendors to book sales meetings before a conference or trade show: timeline, who to target, where to find attendees, message templates and follow-up.
-- [LinkedIn for technical founders selling to CTOs and CISOs](https://a8z.biz/guides/linkedin-for-technical-founders/): How technical founders of cloud, DevOps, data and cybersecurity companies can use LinkedIn content and outbound to get meetings with CTOs, VPs of Engineering and CISOs. What to post, and what to do next.
-- [LinkedIn ghostwriter vs SDR vs agency for B2B founders](https://a8z.biz/guides/linkedin-ghostwriter-vs-sdr/): A LinkedIn ghostwriter gets a founder seen, an SDR books meetings, and an outbound agency runs cold outreach. A practical comparison for B2B tech founders, and when to combine content and outbound.
 - [Outbound agency vs in-house SDR](https://a8z.biz/guides/outbound-agency-vs-in-house-sdr/): A practical comparison of hiring an outbound agency versus an in-house SDR for B2B tech companies: cost components, time to first meeting, risk, control, and when each option makes sense.
-- [What trade show and conference meeting booking costs](https://a8z.biz/guides/trade-show-meeting-booking-cost/): How agencies charge for booking meetings before a trade show or conference: project fee, per meeting, retainer and success fee compared, what drives the price, and how to work out your cost per meeting.
-- [Warm outbound on LinkedIn: turn likes and profile views into meetings](https://a8z.biz/guides/warm-outbound-linkedin/): What to do after someone likes your LinkedIn post, views your profile or accepts your invite: who to write to, what to say, message examples, and when to move to email and phone.
 - [Free conference playbook: land with a full calendar](https://a8z.biz/lm/conference-playbook-free/): Free playbook: how B2B teams book sales meetings before they fly to a conference or trade show. A 12-week timeline, list math, outreach examples, side events and a week-by-week checklist.
 - [Free cold email infrastructure guide](https://a8z.biz/lm/email-infra-playbook-free/): Free guide: the 8 cold email infrastructure mistakes that kill deliverability and how to fix each one. Send limits, inbox warm-up, DNS settings and a pre-campaign checklist.
 
 ## Company
 
-- [Home](https://a8z.biz/): A8Z gets B2B SaaS and tech founders known by their buyers and books qualified sales meetings, through LinkedIn posts, warm and cold outbound, and pre-booked meetings at conferences.
+- [Home](https://a8z.biz/): A8Z gets B2B SaaS and tech founders seen by their buyers and books qualified sales meetings, through founder content, warm and cold outbound, and pre-booked meetings at conferences.
 - [About A8Z and Or Alperovitz](https://a8z.biz/about/): A8Z runs founder-led pipeline and event-led sales for B2B tech companies. Founded by Or Alperovitz, a former B2B SaaS seller to technical buyers, working with clients in the US, Europe and Israel.
-- [FAQ](https://a8z.biz/faq/): Answers about A8Z's Founder-Led Pipeline, outbound as a service and conference meeting booking for B2B tech companies: who it's for, how it works, timelines, channels and markets.
+- [FAQ](https://a8z.biz/faq/): Answers about A8Z's Founder-Led Pipeline, outbound as a service and conference meeting booking for B2B tech companies: who it's for, how it works, timelines, channels, pricing and markets.
