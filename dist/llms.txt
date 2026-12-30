@@ -1,6 +1,6 @@
 # A8Z
 
-> A8Z helps B2B SaaS and tech founders get seen by their buyers and turns that attention into qualified sales meetings. We work in two ways. Founder-Led Pipeline combines founder content on LinkedIn, warm outbound to people who engage, and cold outbound by email, LinkedIn and phone. Event-led Sales pre-books meetings before SaaS, cloud and cybersecurity conferences and puts a sales rep at your booth.
+> A8Z gets B2B SaaS and tech founders known by their buyers and turns that into qualified sales meetings. We work in two ways. Founder-Led Pipeline combines founder content on LinkedIn, warm outbound to people who engage, and cold outbound by email, LinkedIn and phone. Event-led Sales pre-books meetings before SaaS, cloud and cybersecurity conferences and puts a sales rep at your booth.
 
 Key facts:
 - What: Founder-Led Pipeline (founder LinkedIn content, warm outbound and cold outbound in one monthly service), outbound as a service for sales teams, and Event-led Sales: pre-booked sales meetings and a technical sales rep for your booth at SaaS and tech conferences and trade shows. Clients can buy both or only one.
@@ -16,7 +16,7 @@ Key facts:
 
 ## Services
 
-- [Founder-Led Pipeline](https://a8z.biz/founder-led-pipeline/): Done-for-you founder visibility and outbound for B2B SaaS and tech: posts in your voice, warm conversations with buyers who engage, cold outreach by email, LinkedIn and phone, and booked meetings.
+- [Founder-Led Pipeline](https://a8z.biz/founder-led-pipeline/): Done-for-you LinkedIn posts and outbound for B2B SaaS and tech founders: posts in your voice, warm conversations with buyers who engage, cold outreach by email, LinkedIn and phone, and booked meetings.
 - [Outbound as a Service](https://a8z.biz/outbound-as-a-service/): End-to-end outbound that generates qualified sales meetings and sales pipeline for B2B SaaS and tech companies: signal-based prospecting, social listening, email, LinkedIn, cold calling and reply handling.
 
 ## Conference meeting booking
@@ -54,6 +54,6 @@ Key facts:
 
 ## Company
 
-- [Home](https://a8z.biz/): A8Z gets B2B SaaS and tech founders seen by their buyers and books qualified sales meetings, through founder content, warm and cold outbound, and pre-booked meetings at conferences.
+- [Home](https://a8z.biz/): A8Z gets B2B SaaS and tech founders known by their buyers and books qualified sales meetings, through LinkedIn posts, warm and cold outbound, and pre-booked meetings at conferences.
 - [About A8Z and Or Alperovitz](https://a8z.biz/about/): A8Z runs founder-led pipeline and event-led sales for B2B tech companies. Founded by Or Alperovitz, a former B2B SaaS seller to technical buyers, working with clients in the US, Europe and Israel.
 - [FAQ](https://a8z.biz/faq/): Answers about A8Z's Founder-Led Pipeline, outbound as a service and conference meeting booking for B2B tech companies: who it's for, how it works, timelines, channels and markets.
