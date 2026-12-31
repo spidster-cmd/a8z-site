@@ -33,7 +33,6 @@ document.addEventListener('click', function (e) {
   if (!a) return;
   var h = a.href, name = null;
   if (h.indexOf('cal.com/') > -1) name = 'book_call_click';
-  else if (h.indexOf('whatsapp.com/') > -1) name = 'whatsapp_click';
   else if (h.indexOf('mailto:') === 0) name = 'email_click';
   else if (h.indexOf('/lm/email-infra-playbook-free') > -1) name = 'playbook_click';
   else if (h.indexOf('/lm/conference-playbook-free') > -1) name = 'conference_playbook_click';
@@ -179,7 +178,6 @@ document.addEventListener('click', function (e) {
       <p class="foot-h">Contact</p>
       <ul>
         <li><a href="https://cal.com/or-alperovitz/30min">Book a 30-minute call</a></li>
-        <li><a href="https://api.whatsapp.com/send?phone=972545343087">WhatsApp</a></li>
         <li><a href="https://www.linkedin.com/company/a8z/">A8Z on LinkedIn</a></li>
         <li><a href="https://www.linkedin.com/in/or-alperovitz/">Or on LinkedIn</a></li>
       </ul>

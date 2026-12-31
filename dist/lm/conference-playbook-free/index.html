@@ -285,7 +285,6 @@ document.addEventListener('click', function (e) {
   if (!a) return;
   var h = a.href, name = null;
   if (h.indexOf('cal.com/') > -1) name = 'book_call_click';
-  else if (h.indexOf('whatsapp.com/') > -1) name = 'whatsapp_click';
   else if (h.indexOf('mailto:') === 0) name = 'email_click';
   else if (h.indexOf('/lm/email-infra-playbook-free') > -1) name = 'playbook_click';
   else if (h.indexOf('/lm/conference-playbook-free') > -1) name = 'conference_playbook_click';
@@ -323,7 +322,7 @@ document.addEventListener('click', function (e) {
 
       <h1>Land at your next conference with a <em>full calendar</em>.</h1>
 
-      <p class="sub">The playbook I use to book sales meetings before a conference or trade show. 23 pages, built from re:Invent, Web Summit and the shows my clients go to.</p>
+      <p class="sub">The playbook I use to book sales meetings before a conference or trade show. 23 pages, built from AWS re:Invent, AWS Summit, Google Cloud Summit and the shows my clients go to.</p>
 
       <ul class="benefits">
         <li>

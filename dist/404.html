@@ -33,7 +33,6 @@ document.addEventListener('click', function (e) {
   if (!a) return;
   var h = a.href, name = null;
   if (h.indexOf('cal.com/') > -1) name = 'book_call_click';
-  else if (h.indexOf('whatsapp.com/') > -1) name = 'whatsapp_click';
   else if (h.indexOf('mailto:') === 0) name = 'email_click';
   else if (h.indexOf('/lm/email-infra-playbook-free') > -1) name = 'playbook_click';
   else if (h.indexOf('/lm/conference-playbook-free') > -1) name = 'conference_playbook_click';
@@ -71,7 +70,7 @@ document.addEventListener('click', function (e) {
   <div class="wrap foot">
     <div>
       <p class="brand"><img src="/assets/a8z-logo-header.png" alt="A8Z" width="360" height="139"></p>
-      <p>We get B2B tech founders seen by their buyers, then book the meetings. Every month, and at every conference.</p>
+      <p>We get B2B tech founders known by their buyers, then book the meetings. Every month, and at every conference.</p>
       <p><a href="mailto:or@a8z.biz">or@a8z.biz</a></p>
     </div>
     <div>
@@ -87,7 +86,10 @@ document.addEventListener('click', function (e) {
       <p class="foot-h">Conferences</p>
       <ul>
         <li><a href="/conference-meeting-booking/saas-conferences/">SaaS Conferences</a></li>
+        <li><a href="/conference-meeting-booking/saastr-annual-2027/">SaaStr AI Annual</a></li>
         <li><a href="/conference-meeting-booking/rsac-2027/">RSAC</a></li>
+        <li><a href="/conference-meeting-booking/black-hat-usa-2027/">Black Hat USA</a></li>
+        <li><a href="/conference-meeting-booking/data-ai-summit-2027/">Data + AI Summit</a></li>
         <li><a href="/conference-meeting-booking/aws-reinvent/">AWS re:Invent</a></li>
         <li><a href="/conference-meeting-booking/microsoft-ignite/">Microsoft Ignite</a></li>
         <li><a href="/conference-meeting-booking/kubecon-eu-2027/">KubeCon Europe</a></li>
@@ -100,8 +102,11 @@ document.addEventListener('click', function (e) {
       <p class="foot-h">Resources</p>
       <ul>
         <li><a href="/guides/">Guides</a></li>
+        <li><a href="/guides/linkedin-for-technical-founders/">LinkedIn for Technical Founders</a></li>
+        <li><a href="/case-studies/linkedin-post-23-meetings/">Case Study: One Post, 23 Meetings</a></li>
         <li><a href="/case-studies/aws-reinvent-booth-sales-rep/">Case Study: AWS re:Invent</a></li>
         <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/lm/conference-playbook-free/">Free Conference Playbook</a></li>
         <li><a href="/lm/email-infra-playbook-free/">Free Cold Email Infrastructure Guide</a></li>
         <li><a href="/about/">About</a></li>
       </ul>
@@ -110,7 +115,6 @@ document.addEventListener('click', function (e) {
       <p class="foot-h">Contact</p>
       <ul>
         <li><a href="https://cal.com/or-alperovitz/30min">Book a 30-minute call</a></li>
-        <li><a href="https://api.whatsapp.com/send?phone=972545343087">WhatsApp</a></li>
         <li><a href="https://www.linkedin.com/company/a8z/">A8Z on LinkedIn</a></li>
         <li><a href="https://www.linkedin.com/in/or-alperovitz/">Or on LinkedIn</a></li>
       </ul>

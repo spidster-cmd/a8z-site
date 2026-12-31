@@ -49,7 +49,6 @@ document.addEventListener('click', function (e) {
   if (!a) return;
   var h = a.href, name = null;
   if (h.indexOf('cal.com/') > -1) name = 'book_call_click';
-  else if (h.indexOf('whatsapp.com/') > -1) name = 'whatsapp_click';
   else if (h.indexOf('mailto:') === 0) name = 'email_click';
   else if (h.indexOf('/lm/email-infra-playbook-free') > -1) name = 'playbook_click';
   else if (h.indexOf('/lm/conference-playbook-free') > -1) name = 'conference_playbook_click';
